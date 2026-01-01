@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(180deg, #1a1a2e, #16213e);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.buttons button {
+  font-size: 22px;
+  padding: 12px 30px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: #ff6b81;
+  color: white;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+  background: #ff4757;
+}
+
+/* Kalpler */
+.heart {
+  position: absolute;
+  color: #ff6b81;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Kar */
+.snow {
+  position: absolute;
+  top: -10px;
+  color: white;
+  font-size: 14px;
+  opacity: 0.8;
+  animation: snowFall linear infinite;
+}
+
+@keyframes snowFall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* Feyzan yazıları */
+.feyzan {
+  position: absolute;
+  font-size: 60px;
+  color: rgba(255,255,255,0.05);
+  animation: fade 10s linear infinite;
+}
+
+@keyframes fade {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Beni priwine alır mısıınn?</h1>
+  <div class="buttons">
+    <button onclick="alert('💖💖💖')">Eveeeet</button>
+    <button onclick="alert('💞💞💞')">Evet Evet Evet</button>
+  </div>
+</div>
+
+<script>
+// Kalpler
+setInterval(() => {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '❤';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 300);
+
+// Kar
+setInterval(() => {
+  const snow = document.createElement('div');
+  snow.className = 'snow';
+  snow.innerHTML = '❄';
+  snow.style.left = Math.random() * 100 + 'vw';
+  snow.style.fontSize = Math.random() * 10 + 10 + 'px';
+  snow.style.animationDuration = Math.random() * 5 + 5 + 's';
+  document.body.appendChild(snow);
+  setTimeout(() => snow.remove(), 10000);
+}, 200);
+
+// Feyzan yazıları
+setInterval(() => {
+  const f = document.createElement('div');
+  f.className = 'feyzan';
+  f.innerText = 'feyzan';
+  f.style.left = Math.random() * 80 + 'vw';
+  f.style.top = Math.random() * 80 + 'vh';
+  document.body.appendChild(f);
+  setTimeout(() => f.remove(), 10000);
+}, 2500);
+</script>
+
+</body>
+</html>
